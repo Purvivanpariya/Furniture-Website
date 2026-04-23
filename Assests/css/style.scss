@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+        --primary-color:rgb(79, 90, 96);
+        --overpass:"Overpass";
+        --garamond:"adobe-garamond-pro", serif;
+    }
+
+.promo {
+    background-color: rgb(207 176 175);
+    font-family: var(--overpass);
+    font-size: 14px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.font {
+    font-family: var(--overpass);
+    font-size: 16px;
+    color: var(--primary-color);
+
+}
+
+.p-font {
+    font-family: var(--overpass);
+    font-size: 15px;
+    color: var(--primary-color);
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+.contact {
+
+    a,
+    .content {
+        font-family: var(--overpass);
+        font-size: 16px;
+        color: var(--primary-color);
+        transition: all 0.10s;
+    }
+}
+
+.contact {
+    a:hover {
+        color: var(--primary-color);
+        text-decoration: underline !important;
+    }
+}
+
+.menu {
+    font-family: var(--garamond);
+    font-weight: 700;
+    background-color: var(--primary-color);
+
+    li {
+        width: 100%;
+        padding: 10px 0px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.55;
+        color: white;
+    }
+
+    li:hover{
+        background-color: rgb(114 ,123 ,127);
+    }
+
+    li:first-child{
+        background-color: #CFB0AF;
+    }
+
+    li:nth-child(2){
+        background-color: #B36C69;
+    }
+}
+.owl-nav{
+    font-size: 30px;
+}
+.heading{
+    position: relative;
+    z-index: 1;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: var(--garamond);
+    font-weight: 700;
+    color: var(--primary-color);
+    display: table;
+
+}
+.heading::after,.heading::before{
+    position: absolute;
+    right: 100%;
+    top: -4px;
+    bottom: 0;
+    z-index: -1;
+    margin: auto;
+    height: 1px;
+    width: 3000px;
+    background-color: var(--primary-color);
+    content: "";
+}
+.heading::before{
+     
+    left: 100%;
+}
+.header-sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: white;
+}
+.header-sticky .main-logo {
+    display: none;
+}
+.header-sticky .mini-logo {
+    display: block;
+}
+.main-logo {
+    display: block;
+}
+.mini-logo {
+    display: none;
+}
+.sign-up{
+    background-color:var(--primary-color);
+    font-family: var(--garamond);
+    font-weight: 700;   
+    margin: 60px 0;
+    p{
+        font-size: 20px;
+    }
+}
+.ad{
+    p{
+        color:var(--primary-color);
+        font-size: 18px;
+        font-weight: 600;
+        font-family: var(--garamond);
+    }
+}
+.button{
+    border: none;
+    color: var(--primary-color);
+}
+.btnn{
+    button{
+        background-color:var(--primary-color);
+        font-family: var(--garamond);
+        font-weight: 500;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+    }
+}
+.footer{
+    h5 , p{
+        color:var(--primary-color);
+        font-weight: 400;
+    }
+}
+.footer {
+    h5{
+        color:var(--primary-color);
+        font-family: var(--garamond);
+        font-weight: 700; 
+        font-size: 20px;
+    }
+}
+.copyright{
+    p{
+        color:var(--primary-color);
+        font-family: var(--garamond);
+        font-weight: 700; 
+        font-size: 20px;
+    }
+}
+.copyright {
+    h3{
+        font-family: var(--overpass);
+        color:var(--primary-color);
+        font-size: 13px;
+        font-weight: 600;
+    }
+    p{
+        font-size: 17px;
+        font-weight: 600;
+    }
+}
+
+// media Query
+@media (max-width: 991px) {
+        .header-sticky .main-logo {
+            display: block;
+        }
+    
+        .header-sticky .mini-logo {
+            display: none;
+        }
+    .ad{
+        margin-top: 15px;
+    }
+}
+
+.read-more {
+    display: none;
+}
+
+.read-less {
+    display: none;
+}
+@media (max-width: 767px) {
+    .read-more {
+        display: block;
+    }
+
+    .content.active  .read-more {
+        display: none;
+    }
+
+    .content.active .read-less {
+        display: block;
+    }
+
+    .content {
+        p:first-child {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    }
+ 
+    .content.active {
+        p:first-child {
+            display: block;
+        }
+    }
+    .icon-img,.button{
+        display: none;
+    }
+    .slide{
+        display: none;
+    }
+}
+@media (max-width: 768px) {
+   
+}

@@ -1,0 +1,162 @@
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Bold.woff2') format('woff2'),
+        url('../Font/Overpass-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Black.woff2') format('woff2'),
+        url('../Font/Overpass-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-BlackItalic.woff2') format('woff2'),
+        url('../Font/Overpass-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-BoldItalic.woff2') format('woff2'),
+        url('../Font/Overpass-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-ExtraBold.woff2') format('woff2'),
+        url('../Font/Overpass-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-ExtraBoldItalic.woff2') format('woff2'),
+        url('../Font/Overpass-ExtraBoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-ExtraLight.woff2') format('woff2'),
+        url('../Font/Overpass-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-ExtraLightItalic.woff2') format('woff2'),
+        url('../Font/Overpass-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Italic.woff2') format('woff2'),
+        url('../Font/Overpass-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-LightItalic.woff2') format('woff2'),
+        url('../Font/Overpass-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Light.woff2') format('woff2'),
+        url('../Font/Overpass-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-MediumItalic.woff2') format('woff2'),
+        url('../Font/Overpass-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Medium.woff2') format('woff2'),
+        url('../Font/Overpass-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Thin.woff2') format('woff2'),
+        url('../Font/Overpass-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-SemiBoldItalic.woff2') format('woff2'),
+        url('../Font/Overpass-SemiBoldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-Regular.woff2') format('woff2'),
+        url('../Font/Overpass-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-SemiBold.woff2') format('woff2'),
+        url('../Font/Overpass-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Overpass';
+    src: url('../Font/Overpass-ThinItalic.woff2') format('woff2'),
+        url('../Font/Overpass-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
